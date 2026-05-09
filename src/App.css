@@ -1,0 +1,89 @@
+body {
+    background-color: #0d1117;
+    color: #c9d1d9;
+    font-family: sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+
+.app-container {
+    display: flex;
+    gap: 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.order-section, .menu-section {
+    background: #161b22;
+    border: 1px solid #30363d;
+    border-radius: 8px;
+    padding: 20px;
+}
+
+.order-section {
+    flex: 1;
+}
+
+.menu-section {
+    flex: 2;
+}
+
+h2 {
+    color: #58a6ff;
+    border-bottom: 1px solid #30363d;
+    padding-bottom: 10px;
+    margin-top: 0;
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+    gap: 12px;
+}
+
+.menu-card {
+    background: transparent;
+    border: 1px solid #30363d;
+    color: #c9d1d9;
+    padding: 15px;
+    border-radius: 6px;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: 0.2s;
+}
+
+.menu-card:hover {
+    border-color: #58a6ff;
+    background: rgba(88, 166, 255, 0.1);
+}
+
+.menu-item-image {
+    width: 50px;
+    height: 50px;
+    margin-bottom: 10px;
+}
+
+.order-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 0;
+    border-bottom: 1px solid #30363d;
+}
+
+.delete-btn {
+    background: transparent;
+    border: none;
+    color: #f85149;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.total-price {
+    text-align: right;
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #58a6ff;
+    margin-top: 20px;
+}
